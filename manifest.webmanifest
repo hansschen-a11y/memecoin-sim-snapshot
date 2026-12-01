@@ -1,0 +1,26 @@
+{
+  "name": "FOMO 模擬儀表板",
+  "short_name": "FOMO模擬",
+  "description": "FOMO 模擬交易儀表板（公開快照）",
+  "lang": "zh-Hant-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#02070f",
+  "theme_color": "#02070f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
